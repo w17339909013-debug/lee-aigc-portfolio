@@ -15,6 +15,7 @@ node preview-server.js
 ## 当前内容
 
 - 正式域名：`https://leeaigc.art/`。
+- Cloudflare Pages：`https://lee-aigc-portfolio.pages.dev/`。
 - GitHub 仓库：`https://github.com/w17339909013-debug/lee-aigc-portfolio`。
 - 身份：AIGC 动画设计师 / 高级 AI 视觉设计师。
 - 结构：首屏、个人介绍与工作经历、精选项目、项目档案、专业能力矩阵、联系。

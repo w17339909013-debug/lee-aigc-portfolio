@@ -21,7 +21,7 @@ node scripts/build-cloudflare-pages.mjs --site-url=https://lee-aigc-portfolio.pa
 
 ## Wrangler 直接部署
 
-前提：安装 Wrangler，并完成 Cloudflare 登录。
+前提：安装 Wrangler，并完成 Cloudflare 登录。脚本会在没有全局 Wrangler 时自动通过国内 npm 镜像调用 `wrangler@3.90.0`。
 
 ```powershell
 pnpm add -g wrangler
@@ -78,8 +78,8 @@ GitHub Actions 自动部署文件也已包含：
 
 ## 公开地址
 
-默认 Pages 地址：
+当前生产地址：
 
 `https://lee-aigc-portfolio.pages.dev/`
 
-Cloudflare 账户完成授权和首次部署后，以 Wrangler 或控制台实际返回的 `pages.dev` 地址为准。
+构建产物已通过 Wrangler 完成首次生产部署，当前页面、样式、脚本和图片资源均验证为 HTTP 200。
