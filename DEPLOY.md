@@ -3,6 +3,9 @@
 ## 当前站点配置
 
 - 静态站点根目录：当前 `portfolio/` 目录。
+- GitHub 仓库：`https://github.com/w17339909013-debug/lee-aigc-portfolio`
+- GitHub Pages：已启用，发布分支 `main`，目录 `/`。
+- Pages 构建：已成功完成。
 - 自定义域名：`leeaigc.art`。
 - GitHub Pages 域名文件：`CNAME`。
 - Jekyll 已关闭：`.nojekyll`。
@@ -20,7 +23,7 @@
 
 ## DNS 设置
 
-域名必须先完成注册或转入，并能在域名服务商处编辑 DNS。当前公网 DNS 尚未看到 `leeaigc.art` 的 NS 或 A 记录。
+域名必须先完成注册或转入，并能在域名服务商处编辑 DNS。当前注册局 RDAP 返回 `Object not found`，公网 DNS 也返回“DNS 名称不存在”，因此该域名尚未注册。
 
 根域名 `leeaigc.art` 添加以下 A 记录：
 
@@ -35,7 +38,7 @@
 
 | 类型 | 主机记录 | 记录值 |
 | --- | --- | --- |
-| CNAME | www | `<GitHub用户名>.github.io` |
+| CNAME | www | `w17339909013-debug.github.io` |
 
 如果域名服务商支持 AAAA，也可以添加 GitHub Pages 的 IPv6 记录：
 
