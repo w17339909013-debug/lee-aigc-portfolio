@@ -25,6 +25,7 @@ node preview-server.js
 - 图片规格：横向作品统一裁切为 1600 × 900，个人肖像输出为 900 × 1200；项目档案收录 18 张横向画面。
 
 GitHub Pages、自定义域名和 DNS 配置见 [DEPLOY.md](DEPLOY.md)。
+Cloudflare Pages 构建与部署见 [CLOUDFLARE.md](CLOUDFLARE.md)。
 
 ## 替换内容
 

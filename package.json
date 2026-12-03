@@ -1,0 +1,9 @@
+{
+  "name": "lee-aigc-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:cf": "node scripts/build-cloudflare-pages.mjs",
+    "deploy:cf": "powershell -ExecutionPolicy Bypass -File scripts/deploy-cloudflare-pages.ps1"
+  }
+}

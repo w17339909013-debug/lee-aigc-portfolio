@@ -1,0 +1,44 @@
+name: Deploy Cloudflare Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  deployments: write
+
+concurrency:
+  group: cloudflare-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Build static site
+        shell: pwsh
+        env:
+          SITE_URL: ${{ vars.CLOUDFLARE_PAGES_URL }}
+        run: |
+          if ([string]::IsNullOrWhiteSpace($env:SITE_URL)) {
+            $env:SITE_URL = "https://lee-aigc-portfolio.pages.dev"
+          }
+          node scripts/build-cloudflare-pages.mjs --site-url=$env:SITE_URL
+
+      - name: Deploy with Wrangler
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy dist --project-name=lee-aigc-portfolio --branch=main
