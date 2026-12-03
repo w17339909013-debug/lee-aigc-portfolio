@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#070908" />
+  <meta name="description" content="李德欣 LEE — AIGC 动画设计师 / 高级 AI 视觉设计师。专注 AIGC 全流程、3D × IP 开发、商业视觉与动态叙事。" />
+  <title>李德欣 LEE — AIGC 动画设计师 / 高级 AI 视觉设计师</title>
+  <link rel="canonical" href="https://leeaigc.art/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="李德欣 LEE" />
+  <meta property="og:title" content="李德欣 LEE — AIGC 动画设计师" />
+  <meta property="og:description" content="AIGC 全流程、3D × IP 开发、商业视觉与动态叙事作品集。" />
+  <meta property="og:url" content="https://leeaigc.art/" />
+  <meta property="og:image" content="https://leeaigc.art/assets/work-esports-hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="李德欣 LEE — AIGC 动画设计师" />
+  <meta name="twitter:description" content="AIGC 全流程、3D × IP 开发、商业视觉与动态叙事作品集。" />
+  <meta name="twitter:image" content="https://leeaigc.art/assets/work-esports-hero.jpg" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "李德欣",
+      "alternateName": "LEE",
+      "jobTitle": "AIGC 动画设计师 / 高级 AI 视觉设计师",
+      "url": "https://leeaigc.art/",
+      "image": "https://leeaigc.art/assets/portrait-cinematic.jpg",
+      "email": "mailto:1356068033@qq.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "深圳",
+        "addressCountry": "CN"
+      }
+    }
+  </script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#selected">跳至作品</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <div class="page-noise" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#home" aria-label="李德欣 LEE 首页">
+      <span class="brand-name" data-site-brand>LEE</span>
+      <span class="brand-note">AIGC DESIGNER</span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="主导航">
+      <a href="#selected">作品</a>
+      <a href="#about">关于</a>
+      <a href="#archive">项目档案</a>
+      <a href="#capabilities">专业能力</a>
+      <a href="#contact">联系</a>
+    </nav>
+
+    <div class="header-tools">
+      <span class="availability"><i></i> OPEN TO WORK / SHENZHEN</span>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobileMenu">
+        <span>菜单</span>
+        <span class="menu-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobileMenu" aria-label="移动端导航" hidden>
+    <a href="#selected"><span>01</span>作品</a>
+    <a href="#about"><span>02</span>关于</a>
+    <a href="#archive"><span>03</span>项目档案</a>
+    <a href="#capabilities"><span>04</span>专业能力</a>
+    <a href="#contact"><span>05</span>联系</a>
+  </nav>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+      <div class="hero-ambient" aria-hidden="true"></div>
+      <div class="hero-grid-lines" aria-hidden="true"></div>
+
+      <div class="hero-side hero-side-left">
+        <span class="eyebrow">PORTFOLIO<br />2022 — <span data-year>2026</span></span>
+        <div class="hero-filters" role="group" aria-label="首屏作品分类">
+          <button class="hero-filter is-active" type="button" data-hero-filter="all"><span>00</span>全部</button>
+          <button class="hero-filter" type="button" data-hero-filter="AIGC 视觉"><span>01</span>AIGC</button>
+          <button class="hero-filter" type="button" data-hero-filter="IP 设计"><span>02</span>IP</button>
+          <button class="hero-filter" type="button" data-hero-filter="商业全案"><span>03</span>商业</button>
+        </div>
+      </div>
+
+      <div class="hero-side hero-side-right">
+        <span class="eyebrow">AIGC / 3D<br />MOTION / VISUAL</span>
+        <span class="hero-role" data-site-role>AIGC 动画设计师 / 高级 AI 视觉设计师</span>
+      </div>
+
+      <h1 class="hero-name" id="heroTitle" data-site-brand aria-label="李德欣 LEE"></h1>
+
+      <div class="hero-stage" id="heroStage" aria-live="polite"></div>
+
+      <div class="hero-meta">
+        <div class="hero-current">
+          <span class="hero-count" id="heroCounter">01 / 06</span>
+          <div>
+            <span class="hero-category" id="heroCategory">AIGC 视觉</span>
+            <h2 id="heroCurrentTitle">G2 电竞耳机视觉</h2>
+          </div>
+        </div>
+
+        <div class="hero-progress" aria-hidden="true">
+          <span>01</span>
+          <div class="hero-progress-line" id="heroProgressLine"></div>
+          <span id="heroProgressTotal">06</span>
+        </div>
+
+        <div class="hero-actions">
+          <button class="round-button" type="button" id="heroPrevious" aria-label="上一件作品">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" /></svg>
+          </button>
+          <button class="round-button" type="button" id="heroNext" aria-label="下一件作品">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" /></svg>
+          </button>
+          <a class="text-link" href="#about">了解经历 <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="aboutHeading">
+      <div class="section-kicker" data-reveal>
+        <span>01 / THE DESIGNER</span>
+        <i></i>
+        <span>个人介绍</span>
+      </div>
+
+      <div class="about-grid">
+        <figure class="about-portrait" data-reveal>
+          <div class="portrait-frame" id="portraitArt" aria-label="李德欣作品集封面"></div>
+          <figcaption>
+            <span data-site-brand>LEE</span>
+            <span>AIGC ANIMATION DESIGNER</span>
+          </figcaption>
+        </figure>
+
+        <div class="about-copy">
+          <p class="eyebrow" data-reveal>ABOUT / 关于李德欣</p>
+          <h2 id="aboutHeading" data-reveal>从创意到成片<br />让 AI 成为生产力</h2>
+          <p class="about-lead" data-reveal>
+            李德欣，AIGC 动画设计师 / 高级 AI 视觉设计师，现居深圳。具备从创意构思、故事脚本、角色设定、AI 分镜到动态视频生成及后期成片的全流程能力，擅长用 Midjourney、Stable Diffusion、GPT/Gemini、LIBTV、Seedance 等工具搭建可复用的商业视觉工作流。
+          </p>
+
+          <p class="list-label" data-reveal>WORK EXPERIENCE / 工作经历</p>
+          <ul class="credential-list" data-reveal>
+            <li><span>2026.03—08</span><p><strong>天鲲网络 · 高级 AI 视觉设计师</strong><em>主导“MJ 极速概念 + SD 精准控图 + GPT/Gemini 局部重绘”混合工作流，资产交付效率提升 70%，显著降低外包成本。</em></p></li>
+            <li><span>2025.03—2026.02</span><p><strong>飞狐视觉科技（深圳）· AIGC 视觉设计师 / 主美术</strong><em>主导商业视觉项目的 AIGC 创意开发与视觉制作，负责前期概念设计、场景搭建及最终视觉效果把控。</em></p></li>
+            <li><span>2024.04—2025.02</span><p><strong>魔法鸟信息技术（上海）· 视觉创意总监 / 资深视觉设计师</strong><em>组建 XR 视觉事业部，建立“AI 辅助数字视觉 SOP”，基于 AI 分析品牌客群与调性，输出精准技术设计文档。</em></p></li>
+            <li><span>2022.10—2023.12</span><p><strong>游影影游科技 · 概念设计师</strong><em>参与头部大厂 IP 共创，基于高标准美术规范输出高复用率场景概念与光影基调，提供 3D 制作标准。</em></p></li>
+            <li><span>EDUCATION</span><p><strong>兰州交通大学</strong><em>教育背景</em></p></li>
+          </ul>
+
+          <div class="stats" data-reveal>
+            <div><strong data-count="5">5</strong><span>年视觉 / XR / AIGC 经验</span></div>
+            <div><strong data-count="70" data-suffix="%">70%</strong><span>资产交付效率提升</span></div>
+            <div><strong data-count="4">4</strong><span>核心商业全案</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="career-cases" data-reveal>
+        <span class="client-label">代表商业全案</span>
+        <div class="career-list">
+          <article><span>01</span><div><h3>奇瑞 KARRY 发布会全案 / NIKE CIRCLE DANCE LAB</h3><p>主美术 · 开发 3 套运动轨迹可视化方案，将先锋科技融入镜头语言，提升线上传播与转化。</p></div></article>
+          <article><span>02</span><div><h3>米哈游《原神》《崩坏 3》线上音乐会</h3><p>场景概念主创 · 为头部 IP 打造国际化舞美空间与宣发基调，通过 3D 模块结构化复用节省制作成本。</p></div></article>
+          <article><span>03</span><div><h3>杭州亚运会 / 亚残运会</h3><p>视觉概念主创 · 方案获亚组委全票通过，构建亚残运会动态粒子视觉体系，完成国家级项目落地。</p></div></article>
+          <article><span>04</span><div><h3>《归龙潮》前瞻发布会</h3><p>视觉主创 · 以动态化语言完成国潮 IP 的年轻化包装，结合 AI 批量生成实现高效交付。</p></div></article>
+        </div>
+      </div>
+
+      <div class="client-strip" data-reveal>
+        <span class="client-label">品牌与项目</span>
+        <div class="client-row" aria-label="品牌与项目">
+          <span>奇瑞</span><span>NIKE</span><span>米哈游</span><span>杭州亚运会</span>
+          <span>归龙潮</span><span>G2 电竞耳机</span><span>GAWA</span><span>仙境传说 RO</span><span>新天龙八部</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section selected" id="selected" aria-labelledby="selectedHeading">
+      <div class="section-kicker" data-reveal>
+        <span>02 / SELECTED</span>
+        <i></i>
+        <span>商业视觉与原创 IP</span>
+      </div>
+
+      <div class="section-head" data-reveal>
+        <h2 id="selectedHeading">精选项目</h2>
+        <div class="filter-group" id="workFilters" role="group" aria-label="筛选作品">
+          <button class="filter-button is-active" type="button" data-work-filter="all">全部</button>
+          <button class="filter-button" type="button" data-work-filter="AIGC 视觉">AIGC 视觉</button>
+          <button class="filter-button" type="button" data-work-filter="IP 设计">IP 设计</button>
+          <button class="filter-button" type="button" data-work-filter="商业全案">商业全案</button>
+        </div>
+      </div>
+
+      <div class="work-grid" id="workGrid"></div>
+    </section>
+
+    <section class="section archive" id="archive" aria-labelledby="archiveHeading">
+      <div class="section-kicker" data-reveal>
+        <span>03 / PROJECT ARCHIVE</span>
+        <i></i>
+        <span><span id="archiveCount">08</span> CASE FRAMES</span>
+      </div>
+
+      <div class="section-head archive-head" data-reveal>
+        <h2 id="archiveHeading">项目档案</h2>
+        <div class="view-switch" role="group" aria-label="切换浏览视图">
+          <button class="view-button is-active" type="button" data-view="focus">
+            <span class="view-icon focus-icon" aria-hidden="true"></span> 聚焦
+          </button>
+          <button class="view-button" type="button" data-view="grid">
+            <span class="view-icon grid-icon" aria-hidden="true"></span> 平铺
+          </button>
+        </div>
+      </div>
+
+      <div class="archive-focus" id="archiveFocus" data-reveal>
+        <button class="archive-art" id="archiveArt" type="button" aria-label="查看当前项目档案"></button>
+        <div class="archive-meta">
+          <div class="archive-index">
+            <strong id="archiveIndex">01 / 08</strong>
+            <span id="archiveDimensions">1600 × 900</span>
+            <span id="archiveCategory">AIGC VISUAL</span>
+          </div>
+          <div class="archive-dial" id="archiveDial" aria-hidden="true"></div>
+          <div class="archive-controls">
+            <button class="round-button" type="button" id="archivePrevious" aria-label="上一张档案">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" /></svg>
+            </button>
+            <button class="round-button" type="button" id="archiveToggle" aria-label="暂停自动切换" aria-pressed="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6v12M16 6v12" /></svg>
+            </button>
+            <button class="round-button" type="button" id="archiveNext" aria-label="下一张档案">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" /></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="archive-grid" id="archiveGrid" hidden></div>
+    </section>
+
+    <section class="section social" id="capabilities" aria-labelledby="capabilitiesHeading">
+      <div class="section-kicker" data-reveal>
+        <span>04 / CAPABILITIES</span>
+        <i></i>
+        <span><span id="capabilityCount">04</span> 项核心能力</span>
+      </div>
+
+      <div class="section-head" data-reveal>
+        <h2 id="capabilitiesHeading">专业能力矩阵</h2>
+        <span class="section-note">从视觉概念到商业交付的完整链路。</span>
+      </div>
+
+      <div class="social-grid" id="capabilityGrid"></div>
+
+      <div class="tool-stack" data-reveal>
+        <span class="client-label">工具栈 / TOOLKIT</span>
+        <div class="tool-row">
+          <span>Midjourney</span><span>Stable Diffusion</span><span>ComfyUI</span><span>GPT / Gemini</span>
+          <span>LIBTV</span><span>Seedance</span><span>FLUX</span><span>Runway</span>
+          <span>Photoshop</span><span>Blender</span><span>Cinema 4D</span><span>Unreal</span>
+          <span>Premiere</span><span>After Effects</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contactHeading">
+      <div class="section-kicker" data-reveal>
+        <span>05 / CONTACT</span>
+        <i></i>
+        <a href="#home">回到顶部 <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-left">
+          <p class="eyebrow" data-reveal>LET'S BUILD THE NEXT VISUAL</p>
+          <h2 class="contact-name" id="contactHeading" data-site-brand data-reveal>LEE</h2>
+          <div class="contact-details" data-reveal>
+            <a id="contactEmail" href="mailto:1356068033@qq.com">1356068033@qq.com</a>
+            <a id="contactPhone" href="tel:+8613163780825">+86 131 6378 0825</a>
+            <span id="contactLocation">深圳 / 随时到岗</span>
+          </div>
+        </div>
+
+        <div class="contact-right">
+          <p class="eyebrow" data-reveal>合作与项目咨询</p>
+          <h3 data-reveal>让创意更快<br />落到每一个镜头。</h3>
+          <p data-reveal>
+            可承接 AIGC 视觉开发、角色与场景概念、产品视觉、AI 分镜与动态视频、品牌视觉统筹。期待与需要高效内容生产与完整视觉表达的团队合作。
+          </p>
+          <a class="primary-link" id="contactMailLink" href="mailto:1356068033@qq.com" data-reveal>
+            发送邮件 <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <span>© <span data-year>2026</span> 李德欣 <span data-site-brand>LEE</span>. ALL RIGHTS RESERVED.</span>
+        <span>AIGC / 3D / MOTION</span>
+      </footer>
+    </section>
+  </main>
+
+  <div class="work-dialog" id="workDialog" role="dialog" aria-modal="true" aria-labelledby="dialogTitle" hidden>
+    <div class="dialog-backdrop" data-close-dialog></div>
+    <div class="dialog-panel">
+      <button class="dialog-close" type="button" data-close-dialog aria-label="关闭项目详情">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
+      </button>
+      <div class="dialog-art" id="dialogArt"></div>
+      <div class="dialog-copy">
+        <div class="dialog-meta">
+          <span id="dialogCategory">AIGC 视觉</span>
+          <span id="dialogNumber">01 / 06</span>
+        </div>
+        <h2 id="dialogTitle">G2 电竞耳机视觉</h2>
+        <p id="dialogDescription"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+
